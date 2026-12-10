@@ -1,0 +1,3 @@
+#include <stdio.h>
+// comment
+int main() { const char *s = "hello"; return 0; }
